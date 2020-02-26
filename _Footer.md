@@ -1,1 +1,1 @@
-https://github.com/muslumzaric/com.wiki.git
+KAMPANYALAR
